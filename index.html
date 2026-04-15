@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunday Dinner Guide – Canggu, May 25</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Helvetica Neue', Arial, sans-serif; background: #0f0f0f; color: #f0f0f0; }
+  header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); padding: 48px 32px 36px; text-align: center; border-bottom: 2px solid #e94560; }
+  header h1 { font-size: 2.4rem; font-weight: 700; letter-spacing: 2px; color: #fff; }
+  header p { margin-top: 10px; color: #aaa; font-size: 1rem; letter-spacing: 1px; }
+  .legend { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; padding: 20px 32px; background: #1a1a1a; border-bottom: 1px solid #333; }
+  .legend-item { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #ccc; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.5px; }
+  .badge-rooftop { background: #e94560; color: #fff; }
+  .badge-beach { background: #0f9b8e; color: #fff; }
+  .badge-garden { background: #7c4dff; color: #fff; }
+  .badge-indoor { background: #ff6d00; color: #fff; }
+  .badge-asian { background: #c62828; color: #fff; }
+  .badge-value { background: #2e7d32; color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 28px; padding: 36px 32px; max-width: 1400px; margin: 0 auto; }
+  .card { background: #1c1c1c; border-radius: 16px; overflow: hidden; border: 1px solid #2a2a2a; transition: transform 0.2s, box-shadow 0.2s; }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
+  .card-img { width: 100%; height: 220px; object-fit: cover; display: block; }
+  .card-img-placeholder { width: 100%; height: 220px; background: linear-gradient(135deg, #1a1a2e, #0f3460); display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+  .card-body { padding: 20px; }
+  .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+  .card-title { font-size: 1.2rem; font-weight: 700; color: #fff; }
+  .card-subtitle { font-size: 0.8rem; color: #888; margin-top: 3px; }
+  .hh-box { background: linear-gradient(135deg, #1a3a1a, #0d2b0d); border: 1px solid #2d5a2d; border-radius: 10px; padding: 12px 14px; margin: 12px 0; }
+  .hh-title { font-size: 0.7rem; font-weight: 700; color: #4caf50; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+  .hh-deal { font-size: 0.95rem; color: #81c784; font-weight: 600; }
+  .hh-time { font-size: 0.8rem; color: #a5d6a7; margin-top: 2px; }
+  .status-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+  .status-chip { font-size: 0.75rem; padding: 3px 10px; border-radius: 20px; font-weight: 600; }
+  .status-open { background: #1b5e20; color: #a5d6a7; }
+  .status-confirmed { background: #1a237e; color: #90caf9; }
+  .status-unconfirmed { background: #4a1a00; color: #ffcc80; }
+  .beach-tag { display: inline-flex; align-items: center; gap: 6px; background: #0d2b3e; border: 1px solid #1565c0; border-radius: 20px; padding: 4px 12px; font-size: 0.78rem; color: #64b5f6; margin: 8px 0; font-weight: 600; }
+  .note { font-size: 0.82rem; color: #999; margin: 10px 0; line-height: 1.5; }
+  .btn-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; padding-top: 14px; border-top: 1px solid #2a2a2a; align-items: center; }
+  .price-tag { font-size: 0.95rem; font-weight: 700; color: #fff; margin-right: auto; }
+  .price-tag span { font-size: 0.72rem; color: #888; font-weight: 400; display: block; }
+  .btn { display: inline-flex; align-items: center; gap: 5px; padding: 7px 13px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .btn-wa { background: #25d366; color: #fff; }
+  .btn-wa:hover { background: #1ebe57; }
+  .btn-web { background: #1565c0; color: #fff; }
+  .btn-web:hover { background: #1976d2; }
+  .btn-ig { background: #833ab4; color: #fff; }
+  .btn-ig:hover { background: #9c27b0; }
+  .section-title { text-align: center; padding: 32px 32px 4px; font-size: 1.1rem; font-weight: 700; color: #888; letter-spacing: 2px; text-transform: uppercase; }
+  .section-desc { text-align: center; color: #555; font-size: 0.85rem; padding: 6px 32px 0; }
+  .top-pick-banner { background: linear-gradient(90deg, #e94560, #ff6d00); color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; padding: 5px 12px; text-align: center; text-transform: uppercase; }
+  footer { text-align: center; padding: 40px 32px; color: #444; font-size: 0.85rem; border-top: 1px solid #222; margin-top: 20px; line-height: 1.8; }
+  footer strong { color: #666; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌴 Sunday Dinner Guide</h1>
+  <p>Canggu &nbsp;·&nbsp; Sunday, May 25 &nbsp;·&nbsp; Group of 13 &nbsp;·&nbsp; $10–15/person max &nbsp;·&nbsp; Happy Hour &nbsp;·&nbsp; ≤15 min walk to beach</p>
+</header>
+
+<div class="legend">
+  <div class="legend-item"><span class="badge badge-rooftop">ROOFTOP</span> Rooftop with view</div>
+  <div class="legend-item"><span class="badge badge-beach">BEACH</span> Beachfront</div>
+  <div class="legend-item"><span class="badge badge-garden">GARDEN</span> Garden / outdoor</div>
+  <div class="legend-item"><span class="badge badge-indoor">INDOOR</span> Dark &amp; moody indoor</div>
+  <div class="legend-item"><span class="badge badge-asian">ASIAN</span> Asian fusion</div>
+  <div class="legend-item"><span class="badge badge-value">VALUE</span> Upscale under $10</div>
+</div>
+
+<!-- ===================== ROOFTOP ===================== -->
+<div class="section-title">🏆 Rooftop Picks</div>
+<div class="section-desc">Panoramic ocean &amp; sunset views from above</div>
+<div class="grid">
+
+  <!-- UpZscale -->
+  <div class="card">
+    <div class="top-pick-banner">⭐ Best Rooftop Value · Longest Happy Hour</div>
+    <img class="card-img" src="venue_photos/upzscale_rooftop.jpg" alt="UpZscale Rooftop" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🏙️</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">UpZscale Sky Dining &amp; Bar</div>
+          <div class="card-subtitle">Aston Canggu · 5th Floor Rooftop · Batu Bolong</div>
+        </div>
+        <span class="badge badge-rooftop">ROOFTOP</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 7AM–10PM</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">Buy 1 Get 1 FREE on selected cocktails</div>
+        <div class="hh-time">⏰ 12–3PM &amp; 5–7PM · Every day including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Batu Bolong Beach</div>
+      <div class="note">Panoramic ocean rooftop at the Aston hotel. Indonesian &amp; Western menu. Easy for 13 — no minimum spend on general seating. Best confirmed happy hour window in Canggu.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 120–200K++ <span>~$7–12 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/6281239036447" target="_blank">📱 WhatsApp</a>
+        <a class="btn btn-ig" href="https://www.instagram.com/upzscale_skydining/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sol Rooftop -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/sol_rooftop_hero.webp" alt="Sol Rooftop" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">☀️</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Sol Rooftop</div>
+          <div class="card-subtitle">Infinity Pool Rooftop · Pererenan Beach</div>
+        </div>
+        <span class="badge badge-rooftop">ROOFTOP</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 8AM–11PM</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">Happy hour cocktails &amp; beers</div>
+        <div class="hh-time">⏰ 7–9PM · Every night including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~1 min walk · Pererenan Beach</div>
+      <div class="note">Panoramic ocean views + infinity pool. DJ sets at golden hour. Min spend IDR 200K/person for non-bar seating Wed–Sun. Fresh seafood, fish tacos, grilled mains.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 140–250K++ <span>~$8–15 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/6285738078245" target="_blank">📱 WhatsApp</a>
+        <a class="btn btn-web" href="https://solbali.com" target="_blank">🌐 Website</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===================== BEACHFRONT ===================== -->
+<div class="section-title">🌊 Beachfront Options</div>
+<div class="section-desc">Right on the sand — sunset views guaranteed</div>
+<div class="grid">
+
+  <!-- Times Beach Warung -->
+  <div class="card">
+    <div class="top-pick-banner">⭐ Best Beachfront Value</div>
+    <img class="card-img" src="venue_photos/times_beach_warung.jpg" alt="Times Beach Warung" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🏖️</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Times Beach Warung</div>
+          <div class="card-subtitle">Right on the sand · Batu Bolong Beach</div>
+        </div>
+        <span class="badge badge-beach">BEACH</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 6AM–10PM</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">Selected cocktails at special price</div>
+        <div class="hh-time">⏰ 5–8PM · Every day including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~1 min walk · ON Batu Bolong Beach</div>
+      <div class="note">Expat favourite for sunset. Gets busy on Sundays — arrive early or put your name on the waitlist. Indonesian &amp; Western menu, fresh cocktails.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 80–180K++ <span>~$5–11 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/timesbeachwarung/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Othree Beach Bar -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/othree_beach_bar.jpg" alt="Othree Beach Bar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌊</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Othree Beach Bar</div>
+          <div class="card-subtitle">Beachfront + Pool · Pererenan Beach</div>
+        </div>
+        <span class="badge badge-beach">BEACH</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 7AM–10PM</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">Buy 1 Get 1 FREE cocktails</div>
+        <div class="hh-time">⏰ 5–7PM · Every day including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~1 min walk · ON Pererenan Beach</div>
+      <div class="note">Beachfront + pool. ~IDR 200K/person all-in for a full evening. Nasi goreng, grilled chicken, cocktails. Casual and affordable. No minimum spend.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 80–170K++ <span>~$5–10 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/othreebeachbar/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Papi Chulo -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/papi_chulo_beachfront.jpg" alt="Papi Chulo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌴</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Papi Chulo</div>
+          <div class="card-subtitle">Direct Beachfront · Echo Beach</div>
+        </div>
+        <span class="badge badge-beach">BEACH</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 7:30AM–9PM</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">All-day happy hour — check IG story for current deal</div>
+        <div class="hh-time">⏰ All day · Every day including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~1 min walk · ON Echo Beach</div>
+      <div class="note">No minimum spend. No dress code. Best all-day value on this list. Indonesian &amp; Western menu. Direct ocean views, no frills, great for a big group.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 80–160K++ <span>~$5–10 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/papichulo.beachfront/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- La Brisa -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/la_brisa.jpg" alt="La Brisa" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🪵</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">La Brisa</div>
+          <div class="card-subtitle">Eco-Chic Beachfront · Echo Beach</div>
+        </div>
+        <span class="badge badge-beach">BEACH</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 10AM–11PM</span>
+        <span class="status-chip status-confirmed">✔ No Min Spend (general seating)</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">No Minimum Spend on General Seating</div>
+        <div class="hh-deal">Free entry — walk in and grab any open table</div>
+        <div class="hh-time">⏰ Arrive by 5PM for best sunset spots · Book 1 day ahead recommended</div>
+      </div>
+      <div class="beach-tag">🚶 ~1 min walk · ON Echo Beach</div>
+      <div class="note">Iconic driftwood structure on Echo Beach. Seafood share plates, cocktails, stunning sunset views. No entrance fee for general seating. Already on your Tuesday itinerary.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 150–300K++ <span>~$9–18 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/6281139466660" target="_blank">📱 WhatsApp</a>
+        <a class="btn btn-web" href="https://labrisa-bali.com" target="_blank">🌐 Website</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===================== GARDEN ===================== -->
+<div class="section-title">🌿 Garden &amp; Outdoor Options</div>
+<div class="section-desc">Open-air dining with great atmosphere</div>
+<div class="grid">
+
+  <!-- Black Sand Brewery -->
+  <div class="card">
+    <div class="top-pick-banner">⭐ Best Sunday Night Experience · All-You-Can-Eat BBQ</div>
+    <img class="card-img" src="venue_photos/black_sand_texas_sundays.jpg" alt="Black Sand Brewery Texas Sundays" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🍺</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Black Sand Brewery</div>
+          <div class="card-subtitle">"Texas Sundays" · Batu Bolong</div>
+        </div>
+        <span class="badge badge-garden">GARDEN</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 12PM–12AM</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Texas Sundays Special — CONFIRMED</div>
+        <div class="hh-deal">50K pints (~$3) from 3–5PM</div>
+        <div class="hh-time">⏰ Then: All-you-can-eat Texas BBQ + live rock band from 5PM for IDR 150K (~$9) incl. 1 beer</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Batu Bolong Beach</div>
+      <div class="note">Best value Sunday night in Canggu. All-you-can-eat BBQ for ~$9/person including a beer and live band. Perfect for 13 guys on the first night.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 65–150K++ <span>~$4–9 USD/person</span></div>
+        <a class="btn btn-web" href="https://www.blacksandbrewery.com" target="_blank">🌐 Website</a>
+        <a class="btn btn-ig" href="https://www.instagram.com/blacksandbrewery/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lusa By Suka -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/lusa_by_suka2.jpg" alt="Lusa By Suka" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🍹</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Lusa By Suka</div>
+          <div class="card-subtitle">Modern Mediterranean · Berawa</div>
+        </div>
+        <span class="badge badge-garden">GARDEN</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Weekdays confirmed only</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CALL AHEAD FOR SUNDAY</div>
+        <div class="hh-deal">75K cocktails (~$4.50 each)</div>
+        <div class="hh-time">⏰ 5–8PM Mon–Fri confirmed · Sunday unconfirmed — call to verify</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Berawa Beach</div>
+      <div class="note">Modern Mediterranean food in a stylish indoor/outdoor space. Good cocktails. Worth calling to confirm Sunday HH before committing.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 120–200K++ <span>~$7–12 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/lusabysuka/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Santorini Greek -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/santorini_greek.jpg" alt="Santorini Greek Restaurant" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🇬🇷</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Santorini Greek Restaurant</div>
+          <div class="card-subtitle">Blue-walled Santorini-themed · Echo Beach</div>
+        </div>
+        <span class="badge badge-garden">GARDEN</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">All cocktails 60K (~$3.50 each)</div>
+        <div class="hh-time">⏰ 5–8PM daily — best value cocktail HH in Canggu</div>
+      </div>
+      <div class="beach-tag">🚶 ~7 min walk · Echo Beach</div>
+      <div class="note">Authentic Greek food — gyros, souvlaki, mezze. Blue-and-white Santorini aesthetic. Great for a group, easy walk-in. 3-hour happy hour window.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 100–200K++ <span>~$6–12 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/6282341451976" target="_blank">📱 WhatsApp</a>
+        <a class="btn btn-ig" href="https://www.instagram.com/santorinigreekrestaurant/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Beachgarden Organic Kitchen -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/beachgarden_organic.jpg" alt="Beachgarden Organic Kitchen" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌱</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Beachgarden Organic Kitchen</div>
+          <div class="card-subtitle">Garden + Balinese Dance · Batu Bolong</div>
+        </div>
+        <span class="badge badge-garden">GARDEN</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">Buy 2 Get 3 on wines &amp; cocktails</div>
+        <div class="hh-time">⏰ 5–8PM daily · Balinese dance performances some evenings</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Batu Bolong Beach</div>
+      <div class="note">Organic garden setting with Balinese cultural performances. Healthy, fresh menu. Buy 2 Get 3 on drinks is excellent value for a group of 13.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 100–250K++ <span>~$6–15 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/beachgardenbali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===================== DARK & MOODY ===================== -->
+<div class="section-title">🕯️ Dark &amp; Moody Indoor Spots</div>
+<div class="section-desc">Intimate, atmospheric, candlelit — great for a group dinner</div>
+<div class="grid">
+
+  <!-- Billy Ho -->
+  <div class="card">
+    <div class="top-pick-banner">⭐ Best Moody Dinner Experience</div>
+    <img class="card-img" src="venue_photos/billy_ho.webp" alt="Billy Ho" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🥢</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Billy Ho</div>
+          <div class="card-subtitle">Modern Asian Tapas Lounge · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 12PM–late</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">Discounted cocktails &amp; sake</div>
+        <div class="hh-time">⏰ 5–7PM daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~12 min walk · Batu Bolong Beach</div>
+      <div class="note">By chef Will Meyrick. Dark rattan ceiling, warm candlelight, sultry lounge atmosphere. Asian tapas + craft cocktails. 7-course "Feed Me" menu available. One of the most atmospheric rooms in Canggu.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 145–280K++ <span>~$9–17 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/6281239036447" target="_blank">📱 WhatsApp</a>
+        <a class="btn btn-ig" href="https://www.instagram.com/billyho.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- The Shady Pig -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/shady_pig.webp" alt="The Shady Pig" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🐷</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">The Shady Pig</div>
+          <div class="card-subtitle">Speakeasy Bar + Grill · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 5PM–late</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">Discounted cocktails &amp; barrel-aged drinks</div>
+        <div class="hh-time">⏰ 7–9PM Tue–Sun including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~7 min walk · Batu Bolong Beach</div>
+      <div class="note">Dark leather, low lighting, speakeasy feel. DJ after 10PM. Great cocktail menu. Pork-focused grill menu — ribs, pulled pork, smoked meats. Perfect for a group that wants to keep the night going.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 130–250K++ <span>~$8–15 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/theshadypig.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Meimei -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/meimei_interior1.jpg" alt="Meimei" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🔥</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Meimei</div>
+          <div class="card-subtitle">SE Asian BBQ Lounge · Echo Beach</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 5PM–2AM</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Call to confirm Sunday</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">Seen 3–6PM on IG — call to confirm Sunday</div>
+        <div class="hh-time">⏰ +62 812-3456-7890 · Open till 2AM</div>
+      </div>
+      <div class="beach-tag">🚶 ~2 min walk · Echo Beach</div>
+      <div class="note">Dark amber BBQ lounge. SE Asian grilled meats, sharing plates, cocktails. Open till 2AM — great for a late dinner that turns into a night out. Very close to Echo Beach.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 165–350K++ <span>~$10–21 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/meimei.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vore -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/vore_interior1.jpg" alt="Vore" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🥩</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Vore</div>
+          <div class="card-subtitle">Premium Grill House · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 11AM–11PM</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Call to confirm Sunday</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">Discounted cocktails seen on IG — call to confirm</div>
+        <div class="hh-time">⏰ Confirm via WhatsApp or Instagram DM</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Batu Bolong Beach</div>
+      <div class="note">Low lighting, velvet seating, live fire open kitchen. Premium steaks, ribs, grilled seafood. Feels very upscale for the price. One of the most visually impressive dining rooms in Canggu.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 165–400K++ <span>~$10–24 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/vore.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mosto -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/mosto_interior.jpg" alt="Mosto" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🍷</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Mosto</div>
+          <div class="card-subtitle">Natural Wine Bar + Neo-Bistro · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 5PM–12:30AM</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">Discounted wines, cocktails &amp; beers</div>
+        <div class="hh-time">⏰ 4–6PM daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~11 min walk · Batu Bolong Beach</div>
+      <div class="note">Intimate candlelit neo-bistro. Natural wine focus, small plates, charcuterie. Low-lit, romantic atmosphere. Great for a group that wants something more sophisticated. Open till 12:30AM.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 100–250K++ <span>~$6–15 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/mosto.bali/" target="_blank">📸 Instagram</a>
+        <a class="btn btn-web" href="https://mostobali.com" target="_blank">🌐 Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sazón -->
+  <div class="card">
+    <div class="top-pick-banner">⭐ Best Upscale Moody Pick</div>
+    <img class="card-img" src="venue_photos/sazon_interior.jpg" alt="Sazón" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌶️</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Sazón</div>
+          <div class="card-subtitle">Michelin-Chef Mediterranean · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 6PM–late</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">Buy 1 Get 1 FREE cocktails</div>
+        <div class="hh-time">⏰ 6–8PM daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~4 min walk · Batu Bolong Beach</div>
+      <div class="note">Sultry lighting, open kitchen, sleek bar. Mediterranean menu by a Michelin-trained chef. Buy 1 Get 1 cocktails from 6–8PM makes this exceptional value. One of the best food-to-price ratios on the list.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 180–400K++ <span>~$11–24 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/sazon.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lulu Bistrot -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/lulu_bistrot.jpg" alt="Lulu Bistrot" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🎷</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Lulu Bistrot</div>
+          <div class="card-subtitle">French Bistro + Live Jazz · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 5PM–late</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Call to confirm Sunday</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">2-for-1 wines &amp; cocktails seen on IG</div>
+        <div class="hh-time">⏰ 5–7PM — confirm Sunday via Instagram DM</div>
+      </div>
+      <div class="beach-tag">🚶 ~10 min walk · Batu Bolong Beach</div>
+      <div class="note">Parisian grand café aesthetic — warm amber lighting, live jazz, French bistro classics. Steak frites, duck confit, crème brûlée. Perfect first-night vibe if you want something special.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 130–300K++ <span>~$8–18 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/lulubistrot.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Origen -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/origen_interior1.jpg" alt="Origen" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌮</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Origen</div>
+          <div class="card-subtitle">Bold Mexican · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 11AM–late</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">2-for-1 margaritas</div>
+        <div class="hh-time">⏰ 4–7PM daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Batu Bolong Beach</div>
+      <div class="note">Soaring ceilings, dark wood, candlelit. Bold Mexican — tacos, enchiladas, ceviche, wagyu burritos. 3-hour 2-for-1 margarita window is perfect for a group. Lively atmosphere.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 230–400K++ <span>~$14–24 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/origen.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Muda By Suka -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/muda_by_suka.jpg" alt="Muda By Suka" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌙</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Muda By Suka</div>
+          <div class="card-subtitle">Asian Fusion + Onyx Bar · Berawa</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 4:30PM–11PM</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Call to confirm Sunday</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">2-for-1 sundown cocktails seen on IG</div>
+        <div class="hh-time">⏰ Confirm Sunday via Instagram DM</div>
+      </div>
+      <div class="beach-tag">🚶 ~7 min walk · Berawa Beach</div>
+      <div class="note">Dark joglo downstairs, loungey jazz upstairs. Asian fusion menu — bao, dumplings, grilled meats. Onyx bar with craft cocktails. Stylish and intimate. Upstairs has a great late-night vibe.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 165–300K++ <span>~$10–18 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/mudabysuka/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bar Vera -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/bar_vera.jpg" alt="Bar Vera" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🍸</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Bar Vera</div>
+          <div class="card-subtitle">European Bistro + Cocktail Bar · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 12PM–midnight</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">2-for-1 cocktails &amp; LT Lager</div>
+        <div class="hh-time">⏰ 4–7PM daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~4 min walk · Batu Bolong Beach</div>
+      <div class="note">Sleek, sultry, low-lit neighbourhood bistro. European small plates, charcuterie, natural wines. 3-hour 2-for-1 cocktail window. Great for a group that wants a sophisticated but relaxed vibe.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 165–320K++ <span>~$10–19 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/barvera.bali/" target="_blank">📸 Instagram</a>
+        <a class="btn btn-web" href="https://barverabali.com" target="_blank">🌐 Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ina Ré -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/inare_interior1.jpg" alt="Ina Ré" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌿</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Ina Ré</div>
+          <div class="card-subtitle">Latin-Mediterranean · Desa Kitsuné, Pererenan</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 11AM–late</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Call to confirm Sunday</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">4–7PM daily seen at Desa Kitsuné complex</div>
+        <div class="hh-time">⏰ Confirm Ina Ré specifically via Instagram DM</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Pererenan Beach</div>
+      <div class="note">Dimly lit, inside the Desa Kitsuné lifestyle village. Latin-Mediterranean menu — ceviche, grilled meats, tapas. The whole Desa Kitsuné complex is worth exploring before/after dinner.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 120–300K++ <span>~$7–18 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/inare.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ghost Bali -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/ghost_bali.jpg" alt="Ghost Bali" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">👻</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Ghost Bali</div>
+          <div class="card-subtitle">Dark Cocktail Bar + Oysters · Batu Bolong</div>
+        </div>
+        <span class="badge badge-indoor">INDOOR</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 5PM–late</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED SUNDAY</div>
+        <div class="hh-deal">50K beer · 100K spritz · 60K oysters</div>
+        <div class="hh-time">⏰ 4–7PM daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~6 min walk · Batu Bolong Beach</div>
+      <div class="note">Underground moody cocktail bar energy. Best pre-dinner happy hour deal on the entire list — $3 beers and $3.50 oysters from 4–7PM. Great as a first stop before heading to dinner elsewhere.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 65–200K++ <span>~$4–12 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/ghost.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===================== ASIAN FUSION ===================== -->
+<div class="section-title">🥢 Asian Fusion (No Sushi)</div>
+<div class="section-desc">Bold Asian flavours — no raw fish menus</div>
+<div class="grid">
+
+  <!-- Chow Chow Bali -->
+  <div class="card">
+    <div class="top-pick-banner">⭐ Best Value Asian Fusion</div>
+    <img class="card-img" src="venue_photos/chow_chow_bali.jpg" alt="Chow Chow Bali" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🥟</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Chow Chow Bali</div>
+          <div class="card-subtitle">SE Asian Street Food Elevated · Batu Bolong</div>
+        </div>
+        <span class="badge badge-asian">ASIAN</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">50K margaritas + Buy 1 Get 1 cocktails</div>
+        <div class="hh-time">⏰ Daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~10 min walk · Batu Bolong Beach</div>
+      <div class="note">String lights, Vietnamese lanterns, buzzy and intimate. Bao buns, pork ribs, teriyaki, dumplings. Best value Asian fusion in Canggu. Great for groups — sharing plates format.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 85–180K++ <span>~$5–11 USD/person</span></div>
+        <a class="btn btn-web" href="https://chowchowbali.com" target="_blank">🌐 Website</a>
+        <a class="btn btn-ig" href="https://www.instagram.com/chowchowbali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- One Eyed Jack -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/one_eyed_jack.jpg" alt="One Eyed Jack" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🃏</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">One Eyed Jack</div>
+          <div class="card-subtitle">Modern Asian Bar &amp; Grill · Batu Bolong</div>
+        </div>
+        <span class="badge badge-asian">ASIAN</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">Buy 1 Get 1 cocktails</div>
+        <div class="hh-time">⏰ Sun–Thu 2–5PM &amp; after 9PM</div>
+      </div>
+      <div class="beach-tag">🚶 ~7 min walk · Batu Bolong Beach</div>
+      <div class="note">Dark walls, neon murals, moody cocktail lounge. Oysters, grilled meats, Asian small plates. Two happy hour windows — afternoon and late night. Great for a group that wants to keep drinking after dinner.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 120–250K++ <span>~$7–15 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/oneeyedjack.bali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mumbai Kitchen -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/mumbai_kitchen.jpg" alt="Mumbai Kitchen" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🍛</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Mumbai Kitchen</div>
+          <div class="card-subtitle">#1 Asian Restaurant Canggu · Batu Bolong</div>
+        </div>
+        <span class="badge badge-asian">ASIAN</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">Discounted cocktails &amp; beers</div>
+        <div class="hh-time">⏰ 7–9PM daily including Sunday</div>
+      </div>
+      <div class="beach-tag">🚶 ~9 min walk · Batu Bolong Beach</div>
+      <div class="note">#1 Asian restaurant on TripAdvisor Canggu. Indian street food — butter chicken, biryani, tandoori, naan. Vibrant neon signs, warm lighting, lively atmosphere. Great for a group.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 85–180K++ <span>~$5–11 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/mumbaikitchenbali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===================== UPSCALE UNDER $10 ===================== -->
+<div class="section-title">💎 Upscale Experience Under $10/Person</div>
+<div class="section-desc">Feels expensive, costs almost nothing</div>
+<div class="grid">
+
+  <!-- 12 Kitchen & Wine -->
+  <div class="card">
+    <div class="top-pick-banner">⭐ #1 Rated Restaurant in Canggu · Best Value Overall</div>
+    <img class="card-img" src="venue_photos/12_kitchen_wine.jpg" alt="12 Kitchen and Wine" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🍷</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">12 Kitchen &amp; Wine</div>
+          <div class="card-subtitle">#1 TripAdvisor Canggu · Wood-Fired Mediterranean · Berawa</div>
+        </div>
+        <span class="badge badge-value">VALUE</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-confirmed">✔ HH Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — CONFIRMED</div>
+        <div class="hh-deal">50K cocktails (~$3 each)</div>
+        <div class="hh-time">⏰ Daily — check IG for exact times</div>
+      </div>
+      <div class="beach-tag">🚶 ~8 min walk · Berawa Beach</div>
+      <div class="note">Ranked #1 restaurant in all of Canggu on TripAdvisor. Rattan luxury interior, wine wall, wood-fired grill. Feels like a $25/person restaurant but mains start at 80K. Exceptional value. Book ahead for 13.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 80–150K++ <span>~$5–9 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/628113053312" target="_blank">📱 WhatsApp</a>
+        <a class="btn btn-web" href="https://12kitchenwine.com" target="_blank">🌐 Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Zai Cafe -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/zai_cafe.jpg" alt="Zai Cafe" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌿</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Zai Cafe</div>
+          <div class="card-subtitle">Mediterranean · Batu Bolong</div>
+        </div>
+        <span class="badge badge-value">VALUE</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 8AM–11PM</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Confirm via WhatsApp</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">Confirm current deal via WhatsApp</div>
+        <div class="hh-time">⏰ +62 812-3160-9807</div>
+      </div>
+      <div class="beach-tag">🚶 ~8 min walk · Batu Bolong Beach</div>
+      <div class="note">Beautiful open-air island decor. Mezze platters, shaslik skewers, Middle Eastern fusion. Feels like a $20 restaurant but mains start at 85K. Great for groups — sharing plate format.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 85–150K++ <span>~$5–9 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/6281231609807" target="_blank">📱 WhatsApp</a>
+        <a class="btn btn-web" href="https://cafezai.com/reservation" target="_blank">🌐 Reservations</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Racine -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/racine_brochettes.jpg" alt="Racine Warung Gouthé" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🇫🇷</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Racine / Warung Goûthé</div>
+          <div class="card-subtitle">French-Indonesian Brochette Grill · Berawa</div>
+        </div>
+        <span class="badge badge-value">VALUE</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday 9AM–11PM</span>
+        <span class="status-chip status-confirmed">✔ Monday Deal Confirmed</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Monday Special (note: not Sunday)</div>
+        <div class="hh-deal">2-for-1 brochettes 5–8PM (walk-ins only)</div>
+        <div class="hh-time">⏰ Full menu available Sunday · No Sunday-specific HH confirmed</div>
+      </div>
+      <div class="beach-tag">🚶 ~9 min walk · Berawa Beach</div>
+      <div class="note">One of the most beautiful interiors in Bali — French countryside meets Bali rattan. Famous for grilled meat &amp; seafood brochettes cooked to order. Feels far more upscale than the price. Mountain home vibes.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 80–160K++ <span>~$5–10 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/racinebali/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Warung Dandelion -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/warung_dandelion.jpg" alt="Warung Dandelion" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🌼</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Warung Dandelion</div>
+          <div class="card-subtitle">Indonesian Fusion Garden Warung · Canggu</div>
+        </div>
+        <span class="badge badge-value">VALUE</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Confirm via WhatsApp</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">Confirm current deal via WhatsApp</div>
+        <div class="hh-time">⏰ +62 896-2296-5413</div>
+      </div>
+      <div class="beach-tag">🚶 ~10 min walk · Batu Bolong Beach</div>
+      <div class="note">Fairy lights, garden setting, live music, free-roaming bunnies. Indonesian fusion — nasi goreng, satay, fresh juices. Cheapest upscale-feeling option on the list. Great for a relaxed first night.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 50–150K++ <span>~$3–9 USD/person</span></div>
+        <a class="btn btn-wa" href="https://wa.me/6289622965413" target="_blank">📱 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Valle Canggu -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/valle_canggu.jpg" alt="Valle Canggu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🥩</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Valle Canggu</div>
+          <div class="card-subtitle">Spanish/Brazilian BBQ Poolside · Batu Bolong</div>
+        </div>
+        <span class="badge badge-value">VALUE</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Call to confirm Sunday</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">Daily 4–7PM seen on IG — confirm Sunday</div>
+        <div class="hh-time">⏰ Confirm via Instagram DM</div>
+      </div>
+      <div class="beach-tag">🚶 ~5 min walk · Batu Bolong Beach</div>
+      <div class="note">Spanish-Brazilian BBQ in a poolside setting. Churros, empanadas, grilled meats, sangria. Lively atmosphere, great for groups. Poolside setting makes it feel more upscale than the price suggests.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 100–300K++ <span>~$6–18 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/vallecanggu/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alma Tapas Bar -->
+  <div class="card">
+    <img class="card-img" src="venue_photos/alma_tapas.jpg" alt="Alma Tapas Bar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="card-img-placeholder" style="display:none">🥘</div>
+    <div class="card-body">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Alma Tapas Bar</div>
+          <div class="card-subtitle">Spanish Tapas · Berawa</div>
+        </div>
+        <span class="badge badge-value">VALUE</span>
+      </div>
+      <div class="status-row">
+        <span class="status-chip status-open">✅ Open Sunday (daily)</span>
+        <span class="status-chip status-unconfirmed">⚠️ HH: Call to confirm Sunday</span>
+      </div>
+      <div class="hh-box">
+        <div class="hh-title">Happy Hour — VERIFY BEFORE GOING</div>
+        <div class="hh-deal">Confirm via Instagram DM</div>
+        <div class="hh-time">⏰ @almatapasbar</div>
+      </div>
+      <div class="beach-tag">🚶 ~4 min walk · Berawa Beach</div>
+      <div class="note">Rustic brick arches, amber lighting, Spanish tapas. Patatas bravas, croquetas, jamón, sangria. Intimate and cozy — great for a group that wants to share plates and linger over drinks.</div>
+      <div class="btn-row">
+        <div class="price-tag">IDR 150–300K++ <span>~$9–18 USD/person</span></div>
+        <a class="btn btn-ig" href="https://www.instagram.com/almatapasbar/" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <strong>Bali Trip · May 23–31, 2025 · Group of 13</strong><br>
+  All prices shown are per person before 10% service charge + 11% VAT (++ means taxes not included).<br>
+  ⚠️ Venues marked "Call to confirm" should be verified before arrival — happy hours can change.<br>
+  All venues are within 15 minutes walk of the beach in Canggu / Pererenan / Berawa area.<br><br>
+  <em>Guide compiled May 2025 · Prices approximate at IDR 16,869 = $1 USD</em>
+</footer>
+
+</body>
+</html>
